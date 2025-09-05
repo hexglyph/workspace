@@ -1,0 +1,9 @@
+{
+  "name": "my-prisma-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "prisma": "^4.0.0",
+    "prisma-worker": "1.0.0"
+  }
+}
+
